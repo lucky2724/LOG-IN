@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>log_in</title>
+    
+    <style>
+        *{
+            margin: 0;;
+            padding: 0;
+        }
+        body{
+            font-family: Arial;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: black;
+            color: white;
+        }
+        .main{
+            position: relative;
+        }
+        .shape{
+            width: 200px;
+            height: 200px;
+            background-color: white;
+            border-radius: 50%;
+        }
+        .background >:nth-child(1){
+            background: linear-gradient(#1845ad,#23a2f6);
+            position: absolute;
+            top: -100px;
+            left: -100px;
+        }
+        .background >:nth-child(2){
+            background: linear-gradient(to right,#ff512f,#f09819);
+            position: absolute;
+            bottom: -100px;
+            right: -100px;
+        }
+        form{
+            width: 320px;
+            height: 400px;
+            gap: 30px;
+            display: flex;
+            flex-direction: column;
+            background-color: rgba(255,255,255,0.13);
+            padding: 50px;
+            backdrop-filter: blur(10px);
+            border-radius: 5px;
+            box-shadow: 0 0 40px rgba(8,7,16,0.6);
+        }
+        h3{
+            font-size: 34px;
+            text-align: center;
+        }
+        label{
+            font-size: 17px;
+        }
+        input{
+            padding: 12px;
+            background-color: rgba(255,255,255,0.07);
+            border: none;
+            font-size: 15px;
+            margin-top: -15px;
+            border-radius: 6px;
+            color: white;
+        }
+        ::placeholder{
+            color:rgb(218,218,218);
+        }
+        .login{
+            padding: 20px;
+            font-size: 17px;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .login:active{
+            transform: scale(0.9);
+        }
+        .social{
+            display: flex;
+            gap: 90px;
+        }
+        .social .google{
+            background-color: red;
+            padding: 10px 30px;
+            border: none;
+            color: white;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .social .facebook{
+             background-color: rgb(0, 38, 255);
+            padding: 10px 30px;
+            border: none;
+            color: white;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+        .facebook:active{
+            transform: scale(0.9);
+        }
+        .google:active{
+            transform: scale(0.9);
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="background">
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        <form action="">
+            <h3>Login Here</h3>
+            <label for="">Username</label>
+            <input type="email" placeholder="Email or Phone" required>
+             <label for="">Password</label>
+            <input type="password" placeholder="Password" required>
+            <button class="login" onclick="alert('Enter Valid Details!')">Login</button>
+            <div class="social">
+                <button class="google" onclick="alert('Google Connecting On Process! ')">Google</button>
+                <button class="facebook" onclick="alert('Facebook Connecting On Process!')">Facebook</button>
+            </div>
+        </form>
+
+       
+    </div>
+    
+</body>
+</html>
